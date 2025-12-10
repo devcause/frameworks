@@ -2,19 +2,19 @@
 <br>
 <br>
 
-![Glide Design](../assets/images/glide.png)
+![DevCause Design](../assets/images/devcause.png)
 
 <br>
 <br>
 <br>
 
-# Glide Accessibility Framework
+# DevCause Accessibility Framework
 
 <br>
 
-Complete framework for ensuring **Accessibility Compliance** of Glide projects.
+Complete framework for ensuring **Accessibility Compliance** of DevCause projects.
 
-This framework includes guidelines according to `WCAG 2.0` & `WCAG 2.1` - `Level A`. These rules must be followed to make Glide projects accessible.
+This framework includes guidelines according to `WCAG 2.0` & `WCAG 2.1` - `Level A`. These rules must be followed to make DevCause projects accessible.
 
 This document breaks it down to the responsibility level, making it easier for everyone involved in a project to achieve accessibility compliance.
 
@@ -29,13 +29,13 @@ This document breaks it down to the responsibility level, making it easier for e
 
 | #  | Topics |
 |----|-------|
-| 01 | [Responsibilities of Project Manager](https://github.com/abubakar-me/glide-design/blob/master/glide-accessibility-framework/README.md#1%EF%B8%8F%E2%83%A3---responsibilities-of-project-manager) |
-| 02 | [Responsibilities of Designers](https://github.com/abubakar-me/glide-design/blob/master/glide-accessibility-framework/README.md#2%EF%B8%8F%E2%83%A3---responsibilities-of-designers) |
-| 03 | [Responsibilities of Developers](https://github.com/abubakar-me/glide-design/blob/master/glide-accessibility-framework/README.md#3%EF%B8%8F%E2%83%A3---responsibilities-of-developers) |
-| 04 | [Responsibilities of Client](https://github.com/abubakar-me/glide-design/blob/master/glide-accessibility-framework/README.md#4%EF%B8%8F%E2%83%A3---responsibilities-of-client) |
-| 05 | [Responsibilities of Content Editor](https://github.com/abubakar-me/glide-design/blob/master/glide-accessibility-framework/README.md#5%EF%B8%8F%E2%83%A3---responsibilities-of-content-editor) |
-| 06 | [Responsibilities of Tester](https://github.com/abubakar-me/glide-design/blob/master/glide-accessibility-framework/README.md#6%EF%B8%8F%E2%83%A3---responsibilities-of-tester) |
-| 07 | [Accessibility Tools & Resources](https://github.com/abubakar-me/glide-design/blob/master/glide-accessibility-framework/README.md#7%EF%B8%8F%E2%83%A3---accessibility-tools--resources) |
+| 01 | [Responsibilities of Project Manager](https://github.com/devcause/frameworks/blob/master/accessibility-framework/README.md#1%EF%B8%8F%E2%83%A3---responsibilities-of-project-manager) |
+| 02 | [Responsibilities of Designers](https://github.com/devcause/frameworks/blob/master/accessibility-framework/README.md#2%EF%B8%8F%E2%83%A3---responsibilities-of-designers) |
+| 03 | [Responsibilities of Developers](https://github.com/devcause/frameworks/blob/master/accessibility-framework/README.md#3%EF%B8%8F%E2%83%A3---responsibilities-of-developers) |
+| 04 | [Responsibilities of Client](https://github.com/devcause/frameworks/blob/master/accessibility-framework/README.md#4%EF%B8%8F%E2%83%A3---responsibilities-of-client) |
+| 05 | [Responsibilities of Content Editor](https://github.com/devcause/frameworks/blob/master/accessibility-framework/README.md#5%EF%B8%8F%E2%83%A3---responsibilities-of-content-editor) |
+| 06 | [Responsibilities of Tester](https://github.com/devcause/frameworks/blob/master/accessibility-framework/README.md#6%EF%B8%8F%E2%83%A3---responsibilities-of-tester) |
+| 07 | [Accessibility Tools & Resources](https://github.com/devcause/frameworks/blob/master/accessibility-framework/README.md#7%EF%B8%8F%E2%83%A3---accessibility-tools--resources) |
 
 
 <br>
@@ -138,7 +138,7 @@ This document breaks it down to the responsibility level, making it easier for e
 
 ## 2️⃣ - Responsibilities of Designers
 
-> ✔️ Designers should follow these guidelines when creating designs for Glide projects.
+> ✔️ Designers should follow these guidelines when creating designs for DevCause projects.
 
 <br>
 
@@ -225,7 +225,7 @@ This document breaks it down to the responsibility level, making it easier for e
 
 <br>
 
-> ✔️ Developers should follow these guidelines when developing Glide projects.
+> ✔️ Developers should follow these guidelines when developing DevCause projects.
 
 <br>
 
@@ -463,7 +463,7 @@ This document breaks it down to the responsibility level, making it easier for e
 
 <br>
 
-> ✔️ Content editors should follow these guidelines when adding content to Glide projects.
+> ✔️ Content editors should follow these guidelines when adding content to DevCause projects.
 
 <br>
 
